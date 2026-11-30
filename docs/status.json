@@ -1,12 +1,12 @@
 {
  "state": "running",
  "note": "",
- "run_started": "2026-11-30T06:21:27+00:00",
- "updated": "2026-11-30T06:22:38+00:00",
+ "run_started": "2026-11-30T07:17:10+00:00",
+ "updated": "2026-11-30T07:19:25+00:00",
  "targets": 800,
  "done": 0,
  "candidates_this_run": 0,
- "run_id": "46365606596",
+ "run_id": "46372413143",
  "repo": "alexvaldex/nasa-tess-planet-search",
  "feed": []
 }
