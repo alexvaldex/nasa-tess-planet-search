@@ -1,11 +1,11 @@
 # Results summary
 
-_Last updated 2026-11-26 18:26 UTC by the hunting bot._
+_Last updated 2026-12-07 08:23 UTC by the hunting bot._
 
-- Stars analyzed: **350,818**
-- TESS sectors processed: **604,082**
-- Light curve points searched: **1,832,065,049**
-- Signals passing detection: **229,667**
+- Stars analyzed: **350,820**
+- TESS sectors processed: **604,086**
+- Light curve points searched: **1,832,087,104**
+- Signals passing detection: **229,671**
 
   - strong candidate: 76
   - candidate: 314
@@ -16,7 +16,7 @@ _Last updated 2026-11-26 18:26 UTC by the hunting bot._
   - known eb: 279
   - likely eb: 4092
   - variable star: 5094
-  - systematic: 216292
+  - systematic: 216296
   - low score: 2982
 
 **Validation:** blind search recovered 241 of 281 confirmed TESS planets (86%).
