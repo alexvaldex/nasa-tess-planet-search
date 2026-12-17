@@ -1,9 +1,9 @@
 {
-  "checked_utc": "2026-11-26T18:19:31+00:00",
+  "checked_utc": "2026-12-17T16:57:24+00:00",
   "catalogs": {
-    "tois": 8175,
+    "tois": 8183,
     "ctois": 5139,
-    "confirmed_planets": 6162,
+    "confirmed_planets": 6166,
     "tess_ebs": 4578
   },
   "candidates": [
