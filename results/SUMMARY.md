@@ -1,10 +1,10 @@
 # Results summary
 
-_Last updated 2026-12-19 18:19 UTC by the hunting bot._
+_Last updated 2026-12-21 04:17 UTC by the hunting bot._
 
-- Stars analyzed: **350,884**
-- TESS sectors processed: **604,160**
-- Light curve points searched: **1,832,314,987**
+- Stars analyzed: **350,900**
+- TESS sectors processed: **604,181**
+- Light curve points searched: **1,832,367,729**
 - Signals passing detection: **229,681**
 
   - strong candidate: 76
