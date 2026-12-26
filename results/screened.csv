@@ -371463,3 +371463,30 @@ tic,date,sectors,authors,n_points,ra,dec,tmag,best_period,best_sde,n_signals,sta
 137645936,,,,,,,,,,,download_error,90.1,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
 137644929,,,,,,,,,,,download_error,90.1,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
 137644748,,,,,,,,,,,download_error,922.5,Timeout limit of 600 exceeded.
+361122915,,,,,,,,,,,download_error,91.2,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+361303114,,,,,,,,,,,download_error,91.3,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+361262307,,,,,,,,,,,no_tess_data,277.2,
+361813018,,,,,,,,,,,no_tess_data,290.7,
+361196306,,,,,,,,,,,no_tess_data,292.1,
+361196287,,,,,,,,,,,no_tess_data,292.6,
+361303845,,,,,,,,,,,download_error,218.1,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+361305029,,,,,,,,,,,no_tess_data,269.0,
+361122517,,,,,,,,,,,download_error,90.1,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+361812984,,,,,,,,,,,no_tess_data,147.9,
+350424004,,,,,,,,,,,no_tess_data,186.0,
+361303094,,,,,,,,,,,download_error,237.5,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+361305766,,,,,,,,,,,download_error,90.1,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+361812097,,,,,,,,,,,download_error,213.9,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+361262361,,,,,,,,,,,download_error,601.4,Timeout limit of 600 exceeded.
+361195352,,,,,,,,,,,download_error,601.4,Timeout limit of 600 exceeded.
+361305027,,,,,,,,,,,no_tess_data,151.7,
+361263468,,,,,,,,,,,download_error,90.1,"Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
+361263040,,,,,,,,,,,no_tess_data,316.2,
+361811837,,,,,,,,,,,no_tess_data,144.3,
+361263120,,,,,,,,,,,no_tess_data,198.6,
+361195255,,,,,,,,,,,no_tess_data,230.2,
+361263022,,,,,,,,,,,no_tess_data,210.9,
+361813084,,,,,,,,,,,no_tess_data,159.8,
+361263582,,,,,,,,,,,no_tess_data,188.2,
+361196550,,,,,,,,,,,no_tess_data,198.0,
+361262360,,,,,,,,,,,no_tess_data,199.9,
